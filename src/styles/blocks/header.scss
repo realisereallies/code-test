@@ -1,0 +1,187 @@
+@use '../base/variables' as *;
+
+.header {
+  background-color: #F6F6F6;
+}
+
+.header__wrapper {
+  margin: 0 auto;
+  background-color: #2D2D2D;
+  border-radius: 0 0 40px 40px;
+
+  @media (max-width: 767px) {
+    border-radius: 0 0 30px 30px;
+  }
+}
+
+.header__container {
+  padding: 6px 30px 6px 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  @media (max-width: 1919px) {
+    padding: 5px 25px 5px 60px;
+  }
+
+  @media (max-width: 1439px) {
+    padding: 4px 20px 4px 50px;
+  }
+
+  @media (max-width: 1023px) {
+    padding: 4px 15px 4px 30px;
+  }
+
+  @media (max-width: 767px) {
+    padding: 10px 15px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}
+
+.header__logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header__logo-icon {
+  height: 70px;
+  display: block;
+
+  @media (max-width: 1919px) {
+    height: 60px;
+  }
+
+  @media (max-width: 1439px) {
+    height: 55px;
+  }
+
+  @media (max-width: 1023px) {
+    height: 45px;
+  }
+
+  @media (max-width: 767px) {
+    height: 35px;
+  }
+}
+
+.header__nav {
+  display: flex;
+  flex-wrap: wrap;
+  padding-left: 88px;
+  gap: 62px;
+
+  @media (max-width: 1919px) {
+    padding-left: 70px;
+    gap: 50px;
+  }
+
+  @media (max-width: 1439px) {
+    padding-left: 50px;
+    gap: 40px;
+  }
+
+  @media (max-width: 1023px) {
+    padding-left: 30px;
+    gap: 25px;
+  }
+
+  @media (max-width: 767px) {
+    padding-left: 0;
+    gap: 15px;
+    width: 100%;
+    order: 3;
+    margin-top: 10px;
+  }
+}
+
+.header__nav-link {
+  color: $color-white;
+  text-decoration: none;
+  font-size: 24px;
+  transition: color 0.3s;
+  letter-spacing: 0.035em;
+
+  @media (max-width: 1919px) {
+    font-size: 22px;
+  }
+
+  @media (max-width: 1439px) {
+    font-size: 15px;
+  }
+
+  @media (max-width: 1023px) {
+    font-size: 13px;
+  }
+
+  @media (max-width: 767px) {
+    font-size: 11px;
+  }
+}
+
+.header__nav-link:hover {
+  color: $color-orange;
+}
+
+.header__nav-link--active {
+  color: #C0C0C0;
+}
+
+.header__contacts {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  @media (max-width: 767px) {
+    gap: 8px;
+  }
+}
+
+.header__contacts-img img {
+  width: 40px;
+  height: 40px;
+  display: block;
+
+  @media (max-width: 1919px) {
+    width: 36px;
+    height: 36px;
+  }
+
+  @media (max-width: 1439px) {
+    width: 32px;
+    height: 32px;
+  }
+
+  @media (max-width: 1023px) {
+    width: 28px;
+    height: 28px;
+  }
+
+  @media (max-width: 767px) {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+.header__contacts-number {
+  color: $color-white;
+  font-size: 32px;
+  letter-spacing: 0.02em;
+
+  @media (max-width: 1919px) {
+    font-size: 28px;
+  }
+
+  @media (max-width: 1439px) {
+    font-size: 20px;
+  }
+
+  @media (max-width: 1023px) {
+    font-size: 20px;
+  }
+
+  @media (max-width: 767px) {
+    font-size: 14px;
+  }
+}
